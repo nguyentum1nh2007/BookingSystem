@@ -1,0 +1,18 @@
+@layer primeflex, primeng;
+@import 'primeflex/primeflex.css' layer(primeflex);
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+app-admin-layout,
+app-room-management,
+app-booking-management {
+  display: block;
+  width: 100%;
+  flex: 1 1 auto;
+  min-width: 0;
+}
